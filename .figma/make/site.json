@@ -1,0 +1,10 @@
+{
+  "description": "Browse professional speakers, explore talent profiles, and connect with booking support to find the right speaker for your event.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
